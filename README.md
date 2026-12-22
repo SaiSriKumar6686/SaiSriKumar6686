@@ -12,7 +12,7 @@
   <a href="https://x.com/SaisrikumarP"><img src="https://img.shields.io/badge/X-0F172A?style=flat-square&logo=x&logoColor=38BDF8" alt="X"/></a>
 </p>
 
-> 📄 **[View My Resume (One-Page PDF)](https://saisrikumar6686.github.io/SaiSriKumar6686/assets/Parimi_SaiSriKumar_Resume_2026.pdf)** · 🌐 **[Live Portfolio](https://saisrikumar6686.github.io/SaiSriKumar6686/)**
+> 📄 **[View My Resume](https://saisrikumar6686.github.io/SaiSriKumar6686/assets/Parimi_SaiSriKumar_Resume_2026.pdf)** · 🌐 **[Live Portfolio](https://saisrikumar6686.github.io/SaiSriKumar6686/)**
 
 </div>
 
